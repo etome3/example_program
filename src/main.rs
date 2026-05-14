@@ -638,6 +638,7 @@ fn unsafe_demo() {
 //  MAIN — run all the demos
 // ────────────────────────────────────────────────────────────
 fn main() {
+    println!("{:.20}", std::f64::consts::PI);
     println!("=== 1. CONSTANTS & STATICS ===");
     println!("  MAX_POINTS = {}", MAX_POINTS);
     println!("  {}", GREETING);
